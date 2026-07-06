@@ -1,0 +1,15 @@
+{
+  // Deno 拡張機能の機能を明示的に有効化
+  "deno.enable": true,
+  "deno.lint": true,
+  "deno.unstable": ["kv"], // もし KV を使うなら
+
+  // 他のリンターとの干渉を防ぐ設定
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "never",
+    "source.fixAll.biome": "never"
+  },
+  "[typescriptreact]": {
+    "editor.defaultFormatter": "denoland.vscode-deno"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "tasks": {
+    "dev": "deno run -A --node-modules-dir=auto npm:vite"
+  },
+  "imports": {
+    /* -- Builder Tools -- */
+    // vite
+    "vite": "npm:vite@8.1.0",
+    "vite-plugin-solid": "npm:vite-plugin-solid@2.11.12",
+
+    /* -- UI & Styling -- */
+    // solid-js
+    "solid-js": "npm:solid-js@1.9.12",
+    "solid-js/web": "npm:solid-js@1.9.12/web",
+    // ark-ui
+    "@ark-ui/solid": "npm:@ark-ui/solid@^5.37.1",
+    // tailwind
+    "tailwindcss": "npm:tailwindcss@3.4.17",
+    "tailwind-merge": "npm:tailwind-merge@^3.6.0",
+    "tailwind-variants": "npm:tailwind-variants@^3.2.2",
+
+    "autoprefixer": "npm:autoprefixer@^10.5.2",
+    "clsx": "npm:clsx@^2.1.1",
+    "lucide-solid": "npm:lucide-solid@^1.22.0",
+    "postcss": "npm:postcss@^8.5.16",
+
+    /* -- Data & Form -- */
+    // tanstack
+    "@tanstack/solid-form": "npm:@tanstack/solid-form@^1.33.0",
+    "@tanstack/solid-query": "npm:@tanstack/solid-query@^5.101.2",
+    "@tanstack/solid-router": "npm:@tanstack/solid-router@^1.170.16",
+    "@tanstack/solid-table": "npm:@tanstack/solid-table@^8.21.3",
+    //"tanstack": "npm:tanstack@^2.0.3",
+    "arktype": "npm:arktype@^2.2.1",
+    "@supabase/supabase-js": "npm:@supabase/supabase-js@^2.108.2",
+
+    /* -- Utilities -- */
+    "@js-temporal/polyfill": "npm:@js-temporal/polyfill@^0.5.1",
+    "jaconv": "npm:jaconv@^1.1.2",
+    "libphonenumber-js": "npm:libphonenumber-js@^1.13.7"
+  },
+  "compilerOptions": {
+    "jsx": "react-jsx",
+    "jsxImportSource": "solid-js",
+    "lib": ["deno.window", "dom", "dom.iterable"],
+    "types": [
+      "./types/jaconv.d.ts",
+      "./types/supabase-js.d.ts"
+    ],
+    "paths": {
+      "@/*": ["./src/*"],
+      "@f/*": ["./src/features/*"]
+    }
+  }
+}
